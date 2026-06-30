@@ -13,6 +13,7 @@ export default function LoginPage() {
 
   return (
     <div className="flex h-screen items-center flex-col justify-center p-6 ">
+      
       {/* Logo */}
       <div className="flex flex-col justify-center items-center">
         <Image alt="logo" src="/logo.jpg" width={100} height={100} />
